@@ -4,4 +4,4 @@
 | [CU02](CU02) | Reservar boletas | Alta |
 | [CU03](CU03) | Reportar pago | Alta |
 | [CU04](CU04) | Consultar mis compras | Media |
-| [CU05](CU05) | Ver cartelera de eventos | Alta |
+| [CU05](CU05) | Ver los eventos disponibles | Alta |
