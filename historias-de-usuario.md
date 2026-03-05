@@ -1,7 +1,8 @@
-| Código | Nombre | Descripción | Responsable |
-|--------|--------|------------|-------------|
-| [HU001](HU001) | Crear evento | Como usuario deseo crear un evento registrando nombre, fecha, hora, lugar, patrocinador y configuración de zonas para gestionarlo en el sistema. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | @Alison @Sara |
-| [HU002](HU002)| Reservar boletas | Como usuario deseo reservar boletas seleccionando evento, zonas, cantidad y método de pago para asegurar mi entrada al evento. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | @Alison @Sara |
-| [HU003](HU003) | Reportar pago | Como usuario deseo reportar el pago ingresando mi identificación y comprobante para confirmar mi compra reservada. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | @Alison @Sara |
-| [HU004](HU004) | Consultar mis compras | Como usuario deseo visualizar mis compras realizadas para conocer el estado de mis reservas y pagos. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | @Alison @Sara |
-| [HU005](HU005) | Ver cartelera de eventos | Como usuario deseo visualizar la lista de eventos disponibles con fecha y disponibilidad por zona para decidir qué evento reservar. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | @Alison @Sara |
+
+| Código | Nombre | PU | Prioridad | Responsable |
+|------|------|------|------|------|
+| [HU001](HU001) | Crear evento | M | Alta | @Alison @Sara |
+| [HU002](HU002) | Reservar boletas | L | Alta | @Alison @Sara |
+| [HU003](HU003) | Reportar pago | M | Media | @Alison @Sara |
+| [HU004](HU004) | Consultar mis compras | M | Media | @Alison @Sara |
+| [HU005](HU005) | Ver cartelera de eventos | M | Baja | @Alison @Sara |
