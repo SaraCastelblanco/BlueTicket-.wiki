@@ -1,9 +1,12 @@
+<img width="619" height="595" alt="Captura de pantalla 2026-03-04 212719" src="https://github.com/user-attachments/assets/2c618b5d-302e-44d4-b856-0deb2d620d1f" />
+
 | Concepto | Descripción | Observaciones |
 |----------|------------|---------------|
-| Evento | Representa los eventos disponibles en el sistema de boletería. | Contiene información como nombre, fecha, hora, lugar, patrocinador y disponibilidad por zonas (A, B, C). |
-| Compra | Representa la reserva o compra realizada por un usuario para un evento. | Incluye datos del comprador, zonas seleccionadas, número de boletas, valor total y estado (Reservada, Pagada o Cancelada). |
-| Usuario | Representa la persona que realiza la compra de boletas. | Tiene nombre y número de identificación. |
-| Zona | Representa las localidades disponibles dentro de un evento (Zona A, B y C). | Cada zona tiene una cantidad limitada de boletas disponibles. |
-| Evento-Compra | Relaciona las compras realizadas para un evento específico. | Un evento puede tener muchas compras, pero cada compra pertenece a un solo evento. |
-| Compra-Usuario | Relaciona las compras con el usuario que las realiza. | Un usuario puede realizar varias compras, pero cada compra pertenece a un solo usuario. |
-| Evento-Zona | Relaciona cada evento con sus zonas y la disponibilidad de boletas. | Cada evento tiene tres zonas predefinidas con capacidad fija inicial. |
+| Evento | Representa los eventos disponibles en el sistema de boletería. | Contiene nombre, fecha, hora, lugar, patrocinador y disponibilidad por zonas. |
+| Zona | Representa las localidades dentro de un evento (Zona A, B y C). | Cada zona tiene una cantidad limitada de boletas disponibles. |
+| Compra | Representa la reserva o compra realizada por un usuario. | Contiene información del comprador, cantidad de boletas, zonas seleccionadas, valor total y estado. |
+| Usuario | Representa la persona que realiza la compra de boletas. | Se identifica por nombre y número de identificación. |
+| Evento-Zona | Relaciona un evento con sus zonas disponibles. | Un evento tiene tres zonas predefinidas (A, B, C). |
+| Evento-Compra | Relaciona las compras realizadas para un evento. | Un evento puede tener muchas compras, pero cada compra pertenece a un solo evento. |
+| Usuario-Compra | Relaciona las compras con el usuario que las realiza. | Un usuario puede realizar varias compras, pero cada compra pertenece a un solo usuario. |
+
