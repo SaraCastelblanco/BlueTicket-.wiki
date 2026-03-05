@@ -8,8 +8,8 @@
 
 * [Listado de historias de usuario](historias-de-usuario)
 
-#### Diseño UML de la solución
-* [Diseño UML de la solución](Diagrama-de-clases)
+#### Diagrama de clases 
+* [Diagrama de clases versión 1](Diagrama-de-clases)
 
 #### Diseño
 * [Prototipo](Prototipo)
