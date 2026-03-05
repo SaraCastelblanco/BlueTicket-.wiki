@@ -9,7 +9,7 @@
 * [Diagrama de flujo](Diagrama-de-flujo)
 * [Requerimientos](Requerimientos)
 * [Casos de uso](Casos-de-uso)
-* [historias de usuario](historias-de-usuario)
+* [Listado de historias de usuario](historias-de-usuario)
 
 #### Diseño UML de la solución
 * [Diagrama de clases](Diagrama-de-clases)
