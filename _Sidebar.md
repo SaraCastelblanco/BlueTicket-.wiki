@@ -9,7 +9,7 @@
 * [Listado de historias de usuario](historias-de-usuario)
 
 #### Diagrama de clases 
-* [Diagrama de clases versión 1](Diagrama-de-clases)
+* [Diagrama de clases versión 1](Diagrama-de-clases-version-1)
 
 #### Diseño
 * [Prototipo](Prototipo)
