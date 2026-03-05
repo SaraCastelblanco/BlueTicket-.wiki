@@ -5,4 +5,4 @@
 | [HU002](HU002) | Reservar boletas | XL | Alta | @Alison @Sara |
 | [HU003](HU003) | Reportar pago | XL | Alta | @Alison @Sara |
 | [HU004](HU004) | Consultar mis compras | L | Media | @Alison @Sara |
-| [HU005](HU005) | Ver cartelera de eventos | L | Alta | @Alison @Sara |
+| [HU005](HU005) | Ver los ventas disponibles | L | Alta | @Alison @Sara |
