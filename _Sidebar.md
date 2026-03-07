@@ -10,6 +10,7 @@
 
 #### Diagrama de clases 
 * [Diagrama de clases versión 1](Diagrama-de-clases-version-1)
+* [Diagrama de clases versión 2](Diagrama-de-clases-version-2)
 
 #### Diseño
 * [Prototipo](Prototipo)
